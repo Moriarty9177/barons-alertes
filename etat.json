@@ -3236,22 +3236,7 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "218229",
-      "title": "Pokémon - Coffret - Special Box Pokémon Center Hiroshima - en japonais",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-special-box-pokemon-center-hiroshima-en-japonais/",
-      "price": 159.99,
-      "availability": "commandable",
-      "item_category": "Coffrets Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-11-29T14:55:29+00:00",
-      "event_id": "253ec4cf9b6de10b",
-      "published_at": "2026-11-03T13:52:10+00:00",
-      "modified_at": "2026-11-29T14:50:43+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
     {
       "id": "204656",
@@ -5922,6 +5907,20 @@
       "event_id": "b5f9da369242ab16",
       "published_at": "2026-11-03T13:50:49+00:00",
       "modified_at": "2026-11-29T14:49:32+00:00",
+      "release_date": null
+    },
+    {
+      "id": "218229",
+      "title": "Pokémon - Coffret - Special Box Pokémon Center Hiroshima - en japonais",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-special-box-pokemon-center-hiroshima-en-japonais/",
+      "price": 159.99,
+      "availability": "commandable",
+      "item_category": "Coffrets Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-11-29T14:55:29+00:00",
+      "event_id": "253ec4cf9b6de10b",
+      "published_at": "2026-11-03T13:52:10+00:00",
+      "modified_at": "2026-11-29T14:50:43+00:00",
       "release_date": null
     }
   ],
