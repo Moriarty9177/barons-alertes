@@ -3230,7 +3230,10 @@
       "availability": "commandable",
       "item_category": "Coffrets Pokémon",
       "first_seen_at": "2026-11-29T14:55:29+00:00",
-      "last_seen_at": "2026-11-29T14:55:29+00:00"
+      "last_seen_at": "2026-11-29T14:55:29+00:00",
+      "published_at": "2026-11-03T13:52:10+00:00",
+      "modified_at": "2026-11-29T14:50:43+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3243,7 +3246,10 @@
       "item_category": "Coffrets Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-11-29T14:55:29+00:00",
-      "event_id": "253ec4cf9b6de10b"
+      "event_id": "253ec4cf9b6de10b",
+      "published_at": "2026-11-03T13:52:10+00:00",
+      "modified_at": "2026-11-29T14:50:43+00:00",
+      "release_date": null
     }
   ],
   "sent": [
