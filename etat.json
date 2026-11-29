@@ -3223,22 +3223,7 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "218223",
-      "title": "Pokémon - Coffret - Special Box Pokémon Center Tōhoku - en japonais",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-special-box-pokemon-center-tohoku-en-japonais/",
-      "price": 159.99,
-      "availability": "commandable",
-      "item_category": "Coffrets Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-11-29T14:50:35+00:00",
-      "event_id": "b5f9da369242ab16",
-      "published_at": "2026-11-03T13:50:49+00:00",
-      "modified_at": "2026-11-29T14:49:32+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
     {
       "id": "204656",
@@ -5895,6 +5880,20 @@
       "event_id": "69267e53ab9c9b5d",
       "published_at": "2026-11-16T11:23:54+00:00",
       "modified_at": "2026-11-27T11:21:38+00:00",
+      "release_date": null
+    },
+    {
+      "id": "218223",
+      "title": "Pokémon - Coffret - Special Box Pokémon Center Tōhoku - en japonais",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-special-box-pokemon-center-tohoku-en-japonais/",
+      "price": 159.99,
+      "availability": "commandable",
+      "item_category": "Coffrets Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-11-29T14:50:35+00:00",
+      "event_id": "b5f9da369242ab16",
+      "published_at": "2026-11-03T13:50:49+00:00",
+      "modified_at": "2026-11-29T14:49:32+00:00",
       "release_date": null
     }
   ],
