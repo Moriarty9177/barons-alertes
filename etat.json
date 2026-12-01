@@ -5924,6 +5924,7 @@
       "release_date": null
     }
   ],
-  "consecutive_failures": 0,
-  "last_success_at": "2026-12-01T08:35:41+00:00"
+  "consecutive_failures": 1,
+  "last_success_at": "2026-12-01T08:35:41+00:00",
+  "last_failure_at": "2026-12-01T08:40:56+00:00"
 }
