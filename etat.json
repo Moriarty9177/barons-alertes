@@ -3264,20 +3264,6 @@
   },
   "pending": [
     {
-      "id": "212934",
-      "title": "Pokémon - Display - Nuit Noire - ME05 - Boîte de 36 Boosters - en anglais",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-display-nuit-noire-me05-boite-de-36-boosters-en-anglais/",
-      "price": 229.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-02T14:10:39+00:00",
-      "event_id": "9b31e42666d75c84",
-      "published_at": "2026-10-22T06:43:30+00:00",
-      "modified_at": "2026-12-02T14:10:24+00:00",
-      "release_date": null
-    },
-    {
       "id": "168688",
       "title": "Pokémon - Booster - Mega Inferno X - M2 - en coréen",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-booster-mega-inferno-x-m2-en-coreen/",
@@ -5976,6 +5962,20 @@
       "event_id": "253ec4cf9b6de10b",
       "published_at": "2026-11-03T13:52:10+00:00",
       "modified_at": "2026-11-29T14:50:43+00:00",
+      "release_date": null
+    },
+    {
+      "id": "212934",
+      "title": "Pokémon - Display - Nuit Noire - ME05 - Boîte de 36 Boosters - en anglais",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-display-nuit-noire-me05-boite-de-36-boosters-en-anglais/",
+      "price": 229.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-02T14:10:39+00:00",
+      "event_id": "9b31e42666d75c84",
+      "published_at": "2026-10-22T06:43:30+00:00",
+      "modified_at": "2026-12-02T14:10:24+00:00",
       "release_date": null
     }
   ],
