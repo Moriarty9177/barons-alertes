@@ -3262,22 +3262,7 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "168688",
-      "title": "Pokémon - Booster - Mega Inferno X - M2 - en coréen",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-booster-mega-inferno-x-m2-en-coreen/",
-      "price": 3.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-02T14:10:39+00:00",
-      "event_id": "8e590691a762b66b",
-      "published_at": "2026-05-14T09:26:22+00:00",
-      "modified_at": "2026-12-02T14:10:17+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
     {
       "id": "204656",
@@ -5976,6 +5961,20 @@
       "event_id": "9b31e42666d75c84",
       "published_at": "2026-10-22T06:43:30+00:00",
       "modified_at": "2026-12-02T14:10:24+00:00",
+      "release_date": null
+    },
+    {
+      "id": "168688",
+      "title": "Pokémon - Booster - Mega Inferno X - M2 - en coréen",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-booster-mega-inferno-x-m2-en-coreen/",
+      "price": 3.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-02T14:10:39+00:00",
+      "event_id": "8e590691a762b66b",
+      "published_at": "2026-05-14T09:26:22+00:00",
+      "modified_at": "2026-12-02T14:10:17+00:00",
       "release_date": null
     }
   ],
