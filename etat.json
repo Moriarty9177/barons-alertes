@@ -3269,7 +3269,10 @@
       "availability": "commandable",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-09T11:40:37+00:00",
-      "last_seen_at": "2026-12-09T11:40:37+00:00"
+      "last_seen_at": "2026-12-09T11:40:37+00:00",
+      "published_at": "2026-12-09T10:42:23+00:00",
+      "modified_at": "2026-12-09T11:40:01+00:00",
+      "release_date": null
     },
     "236471": {
       "id": "236471",
@@ -3279,7 +3282,10 @@
       "availability": "commandable",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-09T11:40:37+00:00",
-      "last_seen_at": "2026-12-09T11:40:37+00:00"
+      "last_seen_at": "2026-12-09T11:40:37+00:00",
+      "published_at": "2026-12-09T10:42:18+00:00",
+      "modified_at": "2026-12-09T11:40:07+00:00",
+      "release_date": null
     },
     "236470": {
       "id": "236470",
@@ -3289,7 +3295,10 @@
       "availability": "commandable",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-09T11:40:37+00:00",
-      "last_seen_at": "2026-12-09T11:40:37+00:00"
+      "last_seen_at": "2026-12-09T11:40:37+00:00",
+      "published_at": "2026-12-09T10:42:14+00:00",
+      "modified_at": "2026-12-09T11:40:12+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3302,7 +3311,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-09T11:40:37+00:00",
-      "event_id": "4ac7e92720acf224"
+      "event_id": "4ac7e92720acf224",
+      "published_at": "2026-12-09T10:42:23+00:00",
+      "modified_at": "2026-12-09T11:40:01+00:00",
+      "release_date": null
     },
     {
       "id": "236471",
@@ -3313,7 +3325,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-09T11:40:37+00:00",
-      "event_id": "4a8fcfff668225c2"
+      "event_id": "4a8fcfff668225c2",
+      "published_at": "2026-12-09T10:42:18+00:00",
+      "modified_at": "2026-12-09T11:40:07+00:00",
+      "release_date": null
     },
     {
       "id": "236470",
@@ -3324,7 +3339,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-09T11:40:37+00:00",
-      "event_id": "0f21412081ad23e7"
+      "event_id": "0f21412081ad23e7",
+      "published_at": "2026-12-09T10:42:14+00:00",
+      "modified_at": "2026-12-09T11:40:12+00:00",
+      "release_date": null
     }
   ],
   "sent": [
