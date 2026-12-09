@@ -3303,20 +3303,6 @@
   },
   "pending": [
     {
-      "id": "236472",
-      "title": "Pokémon - Pack - 1 UPC Mentali 30e ans + 1 Deck Combat de Ligue Mewtwo-ex + 2 Duopack ME04 & ME05 + 2 Tripack ME03 + 2 Tripack ME04 + 2 Tripack ME05 + 1 Portfolio Darkrai 9 pochettes - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-upc-mentali-30e-ans-1-deck-combat-de-ligue-mewtwo-ex-2-duopack-me04-me05-2-tripack-me03-2-tripack-me04-2-tripack-me05-1-portfolio-darkrai-9-pochettes-en-francais/",
-      "price": 659.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-09T11:40:37+00:00",
-      "event_id": "4ac7e92720acf224",
-      "published_at": "2026-12-09T10:42:23+00:00",
-      "modified_at": "2026-12-09T11:40:01+00:00",
-      "release_date": null
-    },
-    {
       "id": "236471",
       "title": "Pokémon - Pack - 1 UPC Mentali 30e ans + 1 Display Chaos Ascendant (ME04) + 1 Portfolio Darkrai 9 pochettes - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-upc-mentali-30e-ans-1-display-chaos-ascendant-me04-1-portfolio-darkrai-9-pochettes-en-francais/",
@@ -6057,6 +6043,20 @@
       "event_id": "8e590691a762b66b",
       "published_at": "2026-05-14T09:26:22+00:00",
       "modified_at": "2026-12-02T14:10:17+00:00",
+      "release_date": null
+    },
+    {
+      "id": "236472",
+      "title": "Pokémon - Pack - 1 UPC Mentali 30e ans + 1 Deck Combat de Ligue Mewtwo-ex + 2 Duopack ME04 & ME05 + 2 Tripack ME03 + 2 Tripack ME04 + 2 Tripack ME05 + 1 Portfolio Darkrai 9 pochettes - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-upc-mentali-30e-ans-1-deck-combat-de-ligue-mewtwo-ex-2-duopack-me04-me05-2-tripack-me03-2-tripack-me04-2-tripack-me05-1-portfolio-darkrai-9-pochettes-en-francais/",
+      "price": 659.99,
+      "availability": "commandable",
+      "item_category": "Pack Produits",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-09T11:40:37+00:00",
+      "event_id": "4ac7e92720acf224",
+      "published_at": "2026-12-09T10:42:23+00:00",
+      "modified_at": "2026-12-09T11:40:01+00:00",
       "release_date": null
     }
   ],
