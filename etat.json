@@ -3303,20 +3303,6 @@
   },
   "pending": [
     {
-      "id": "236471",
-      "title": "Pokémon - Pack - 1 UPC Mentali 30e ans + 1 Display Chaos Ascendant (ME04) + 1 Portfolio Darkrai 9 pochettes - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-upc-mentali-30e-ans-1-display-chaos-ascendant-me04-1-portfolio-darkrai-9-pochettes-en-francais/",
-      "price": 709.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-09T11:40:37+00:00",
-      "event_id": "4a8fcfff668225c2",
-      "published_at": "2026-12-09T10:42:18+00:00",
-      "modified_at": "2026-12-09T11:40:07+00:00",
-      "release_date": null
-    },
-    {
       "id": "236470",
       "title": "Pokémon - Pack - 1 UPC Mentali 30e ans + 1 Display Flammes Obsidiennes (EV03) + 1 Portfolio Darkrai 9 pochettes - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-upc-mentali-30e-ans-1-display-flammes-obsidiennes-ev03-1-portfolio-darkrai-9-pochettes-en-francais/",
@@ -6057,6 +6043,20 @@
       "event_id": "4ac7e92720acf224",
       "published_at": "2026-12-09T10:42:23+00:00",
       "modified_at": "2026-12-09T11:40:01+00:00",
+      "release_date": null
+    },
+    {
+      "id": "236471",
+      "title": "Pokémon - Pack - 1 UPC Mentali 30e ans + 1 Display Chaos Ascendant (ME04) + 1 Portfolio Darkrai 9 pochettes - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-upc-mentali-30e-ans-1-display-chaos-ascendant-me04-1-portfolio-darkrai-9-pochettes-en-francais/",
+      "price": 709.99,
+      "availability": "commandable",
+      "item_category": "Pack Produits",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-09T11:40:37+00:00",
+      "event_id": "4a8fcfff668225c2",
+      "published_at": "2026-12-09T10:42:18+00:00",
+      "modified_at": "2026-12-09T11:40:07+00:00",
       "release_date": null
     }
   ],
