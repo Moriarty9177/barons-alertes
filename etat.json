@@ -3342,20 +3342,6 @@
   },
   "pending": [
     {
-      "id": "237525",
-      "title": "Pokémon - ETB - Mascarade Crépusculaire - EV06 - Coffret Dresseur d'Elite en français (scellage abîmé)",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-etb-mascarade-crepusculaire-ev06-coffret-dresseur-delite-en-francais-scellage-abime/",
-      "price": 64.99,
-      "availability": "commandable",
-      "item_category": "Abîmée",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-11T10:15:45+00:00",
-      "event_id": "c9ea9e2499fab710",
-      "published_at": "2026-12-11T09:31:22+00:00",
-      "modified_at": "2026-12-11T10:14:07+00:00",
-      "release_date": null
-    },
-    {
       "id": "237524",
       "title": "Pokémon - Display - Nuit Noire - ME05 - Boite de 36 boosters en français (scellage abîmé)",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-display-nuit-noire-me05-boite-de-36-boosters-en-francais-scellage-abime/",
@@ -6138,6 +6124,20 @@
       "event_id": "c2f408bc8c63e650",
       "published_at": "2026-06-09T09:27:00+00:00",
       "modified_at": "2026-12-11T09:53:35+00:00",
+      "release_date": null
+    },
+    {
+      "id": "237525",
+      "title": "Pokémon - ETB - Mascarade Crépusculaire - EV06 - Coffret Dresseur d'Elite en français (scellage abîmé)",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-etb-mascarade-crepusculaire-ev06-coffret-dresseur-delite-en-francais-scellage-abime/",
+      "price": 64.99,
+      "availability": "commandable",
+      "item_category": "Abîmée",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-11T10:15:45+00:00",
+      "event_id": "c9ea9e2499fab710",
+      "published_at": "2026-12-11T09:31:22+00:00",
+      "modified_at": "2026-12-11T10:14:07+00:00",
       "release_date": null
     }
   ],
