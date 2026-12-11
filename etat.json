@@ -3353,37 +3353,8 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "237620",
-      "title": "Pokémon - Display - Aura Seeker - M7 - Boite de 30 boosters en japonais",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-display-aura-seeker-m7-boite-de-30-boosters-en-japonais/",
-      "price": 79.99,
-      "availability": "precommande",
-      "item_category": "Display Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-11T12:31:07+00:00",
-      "event_id": "f481988afcf57136",
-      "published_at": "2026-12-11T12:12:32+00:00",
-      "modified_at": "2026-12-11T12:29:06+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
-    {
-      "id": "204656",
-      "title": "Pokémon - Pack - 1 Pokébox 30e ans Amphinobi ex + 1 Coffret Méga-Amphinobi ex + 1 Mini Tin ME03/ME04 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-pokebox-30e-ans-amphinobi-ex-1-coffret-mega-amphinobi-ex-1-mini-tin-me03-me04-en-francais/",
-      "price": 109.99,
-      "availability": "precommande",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-07T09:18:44+00:00",
-      "event_id": "d6d132c59c658e0a",
-      "published_at": "2026-09-30T16:01:07+00:00",
-      "modified_at": "2026-10-07T09:01:44+00:00",
-      "release_date": "16 Octobre 2026"
-    },
     {
       "id": "204638",
       "title": "Pokémon - Pack - 1 Duopack 30e ans + 2 Mini Tins ME03/ME04 - en français",
@@ -6165,6 +6136,20 @@
       "event_id": "d04664b32f82183e",
       "published_at": "2026-12-11T09:30:53+00:00",
       "modified_at": "2026-12-11T10:13:47+00:00",
+      "release_date": null
+    },
+    {
+      "id": "237620",
+      "title": "Pokémon - Display - Aura Seeker - M7 - Boite de 30 boosters en japonais",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-display-aura-seeker-m7-boite-de-30-boosters-en-japonais/",
+      "price": 79.99,
+      "availability": "precommande",
+      "item_category": "Display Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-11T12:31:07+00:00",
+      "event_id": "f481988afcf57136",
+      "published_at": "2026-12-11T12:12:32+00:00",
+      "modified_at": "2026-12-11T12:29:06+00:00",
       "release_date": null
     }
   ],
