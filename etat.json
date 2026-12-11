@@ -3394,20 +3394,6 @@
   },
   "pending": [
     {
-      "id": "59045",
-      "title": "Pokémon - Display - Étincelles Déferlantes - EV08 - Boîte de 36 Boosters en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/display-ev08-etincelles-deferlantes-pokemon-en-francais/",
-      "price": 269.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-11T15:45:44+00:00",
-      "event_id": "fcc0a29a277d35c3",
-      "published_at": "2024-08-26T09:59:58+00:00",
-      "modified_at": "2026-12-11T15:45:24+00:00",
-      "release_date": null
-    },
-    {
       "id": "126310",
       "title": "Pokémon - Coffret Collection Poster Premium - Méga-Gardevoir - Héros Transcendants - ME2.5 - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-collection-poster-premium-mega-gardevoir-heros-transcendants-me2-5-en-francais/",
@@ -3423,20 +3409,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "202854",
-      "title": "Pokémon - Deck - 30e Anniversaire - Mentali - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-30e-anniverssaire-mentali-en-francais/",
-      "price": 54.99,
-      "availability": "precommande",
-      "item_category": "Deck de Combat Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-07T09:18:44+00:00",
-      "event_id": "d5a8c608bb47e0d3",
-      "published_at": "2026-09-24T08:32:13+00:00",
-      "modified_at": "2026-10-07T09:01:05+00:00",
-      "release_date": "30 Octobre 2026"
-    },
     {
       "id": "202853",
       "title": "Pokémon - Deck - 30e Anniversaire - Noctali - en français",
@@ -6218,6 +6190,20 @@
       "event_id": "db5d5fec034a61e9",
       "published_at": "2025-08-01T16:43:54+00:00",
       "modified_at": "2026-12-11T15:41:23+00:00",
+      "release_date": null
+    },
+    {
+      "id": "59045",
+      "title": "Pokémon - Display - Étincelles Déferlantes - EV08 - Boîte de 36 Boosters en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/display-ev08-etincelles-deferlantes-pokemon-en-francais/",
+      "price": 269.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-11T15:45:44+00:00",
+      "event_id": "fcc0a29a277d35c3",
+      "published_at": "2024-08-26T09:59:58+00:00",
+      "modified_at": "2026-12-11T15:45:24+00:00",
       "release_date": null
     }
   ],
