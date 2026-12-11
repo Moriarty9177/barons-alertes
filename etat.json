@@ -3394,20 +3394,6 @@
   },
   "pending": [
     {
-      "id": "93737",
-      "title": "Pokémon - Tripack - Méga-Évolution - Akwakwak - ME01 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/tripack-pokemon/pokemon-tripack-akwakwak-mega-evolution-m1l-en-francais/",
-      "price": 29.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-11T15:45:44+00:00",
-      "event_id": "db5d5fec034a61e9",
-      "published_at": "2025-08-01T16:43:54+00:00",
-      "modified_at": "2026-12-11T15:41:23+00:00",
-      "release_date": null
-    },
-    {
       "id": "59045",
       "title": "Pokémon - Display - Étincelles Déferlantes - EV08 - Boîte de 36 Boosters en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/display-ev08-etincelles-deferlantes-pokemon-en-francais/",
@@ -3437,20 +3423,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "204638",
-      "title": "Pokémon - Pack - 1 Duopack 30e ans + 2 Mini Tins ME03/ME04 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/pack-produits/pokemon-pack-1-duopack-30e-ans-2-mini-tins-me03-me04-en-francais/",
-      "price": 53.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-07T09:18:44+00:00",
-      "event_id": "3028403bfe74bdc4",
-      "published_at": "2026-09-30T15:32:43+00:00",
-      "modified_at": "2026-10-07T09:01:41+00:00",
-      "release_date": null
-    },
     {
       "id": "202854",
       "title": "Pokémon - Deck - 30e Anniversaire - Mentali - en français",
@@ -6232,6 +6204,20 @@
       "event_id": "f481988afcf57136",
       "published_at": "2026-12-11T12:12:32+00:00",
       "modified_at": "2026-12-11T12:29:06+00:00",
+      "release_date": null
+    },
+    {
+      "id": "93737",
+      "title": "Pokémon - Tripack - Méga-Évolution - Akwakwak - ME01 - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/tripack-pokemon/pokemon-tripack-akwakwak-mega-evolution-m1l-en-francais/",
+      "price": 29.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-11T15:45:44+00:00",
+      "event_id": "db5d5fec034a61e9",
+      "published_at": "2025-08-01T16:43:54+00:00",
+      "modified_at": "2026-12-11T15:41:23+00:00",
       "release_date": null
     }
   ],
