@@ -3308,7 +3308,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-11T09:55:32+00:00",
-      "last_seen_at": "2026-12-11T09:55:32+00:00"
+      "last_seen_at": "2026-12-11T09:55:32+00:00",
+      "published_at": "2026-06-09T09:27:00+00:00",
+      "modified_at": "2026-12-11T09:53:35+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3321,7 +3324,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-11T09:55:32+00:00",
-      "event_id": "c2f408bc8c63e650"
+      "event_id": "c2f408bc8c63e650",
+      "published_at": "2026-06-09T09:27:00+00:00",
+      "modified_at": "2026-12-11T09:53:35+00:00",
+      "release_date": null
     }
   ],
   "sent": [
