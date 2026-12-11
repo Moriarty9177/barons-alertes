@@ -3321,7 +3321,10 @@
       "availability": "commandable",
       "item_category": "Abîmée",
       "first_seen_at": "2026-12-11T10:15:45+00:00",
-      "last_seen_at": "2026-12-11T10:15:45+00:00"
+      "last_seen_at": "2026-12-11T10:15:45+00:00",
+      "published_at": "2026-12-11T09:31:22+00:00",
+      "modified_at": "2026-12-11T10:14:07+00:00",
+      "release_date": null
     },
     "237524": {
       "id": "237524",
@@ -3331,7 +3334,10 @@
       "availability": "commandable",
       "item_category": "Abîmée",
       "first_seen_at": "2026-12-11T10:15:45+00:00",
-      "last_seen_at": "2026-12-11T10:15:45+00:00"
+      "last_seen_at": "2026-12-11T10:15:45+00:00",
+      "published_at": "2026-12-11T09:30:53+00:00",
+      "modified_at": "2026-12-11T10:13:47+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3344,7 +3350,10 @@
       "item_category": "Abîmée",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-11T10:15:45+00:00",
-      "event_id": "c9ea9e2499fab710"
+      "event_id": "c9ea9e2499fab710",
+      "published_at": "2026-12-11T09:31:22+00:00",
+      "modified_at": "2026-12-11T10:14:07+00:00",
+      "release_date": null
     },
     {
       "id": "237524",
@@ -3355,7 +3364,10 @@
       "item_category": "Abîmée",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-11T10:15:45+00:00",
-      "event_id": "d04664b32f82183e"
+      "event_id": "d04664b32f82183e",
+      "published_at": "2026-12-11T09:30:53+00:00",
+      "modified_at": "2026-12-11T10:13:47+00:00",
+      "release_date": null
     }
   ],
   "sent": [
