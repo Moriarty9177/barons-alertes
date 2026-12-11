@@ -3347,7 +3347,10 @@
       "availability": "precommande",
       "item_category": "Display Pokémon",
       "first_seen_at": "2026-12-11T12:31:07+00:00",
-      "last_seen_at": "2026-12-11T12:31:07+00:00"
+      "last_seen_at": "2026-12-11T12:31:07+00:00",
+      "published_at": "2026-12-11T12:12:32+00:00",
+      "modified_at": "2026-12-11T12:29:06+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3360,7 +3363,10 @@
       "item_category": "Display Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-11T12:31:07+00:00",
-      "event_id": "f481988afcf57136"
+      "event_id": "f481988afcf57136",
+      "published_at": "2026-12-11T12:12:32+00:00",
+      "modified_at": "2026-12-11T12:29:06+00:00",
+      "release_date": null
     }
   ],
   "sent": [
