@@ -3399,7 +3399,10 @@
       "availability": "commandable",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-14T15:55:30+00:00",
-      "last_seen_at": "2026-12-14T15:55:30+00:00"
+      "last_seen_at": "2026-12-14T15:55:30+00:00",
+      "published_at": "2026-12-14T13:43:29+00:00",
+      "modified_at": "2026-12-14T15:52:27+00:00",
+      "release_date": null
     },
     "239059": {
       "id": "239059",
@@ -3409,7 +3412,10 @@
       "availability": "commandable",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-14T15:55:30+00:00",
-      "last_seen_at": "2026-12-14T15:55:30+00:00"
+      "last_seen_at": "2026-12-14T15:55:30+00:00",
+      "published_at": "2026-12-14T13:43:11+00:00",
+      "modified_at": "2026-12-14T15:52:37+00:00",
+      "release_date": null
     },
     "239058": {
       "id": "239058",
@@ -3419,7 +3425,10 @@
       "availability": "commandable",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-14T15:55:30+00:00",
-      "last_seen_at": "2026-12-14T15:55:30+00:00"
+      "last_seen_at": "2026-12-14T15:55:30+00:00",
+      "published_at": "2026-12-14T13:42:54+00:00",
+      "modified_at": "2026-12-14T15:52:55+00:00",
+      "release_date": null
     },
     "239057": {
       "id": "239057",
@@ -3429,7 +3438,10 @@
       "availability": "commandable",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-14T15:55:30+00:00",
-      "last_seen_at": "2026-12-14T15:55:30+00:00"
+      "last_seen_at": "2026-12-14T15:55:30+00:00",
+      "published_at": "2026-12-14T13:42:35+00:00",
+      "modified_at": "2026-12-14T15:53:12+00:00",
+      "release_date": null
     },
     "239056": {
       "id": "239056",
@@ -3439,7 +3451,10 @@
       "availability": "commandable",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-14T15:55:30+00:00",
-      "last_seen_at": "2026-12-14T15:55:30+00:00"
+      "last_seen_at": "2026-12-14T15:55:30+00:00",
+      "published_at": "2026-12-14T13:42:12+00:00",
+      "modified_at": "2026-12-14T15:53:30+00:00",
+      "release_date": null
     },
     "239055": {
       "id": "239055",
@@ -3449,7 +3464,10 @@
       "availability": "commandable",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-14T15:55:30+00:00",
-      "last_seen_at": "2026-12-14T15:55:30+00:00"
+      "last_seen_at": "2026-12-14T15:55:30+00:00",
+      "published_at": "2026-12-14T13:41:58+00:00",
+      "modified_at": "2026-12-14T15:53:39+00:00",
+      "release_date": null
     },
     "239054": {
       "id": "239054",
@@ -3459,7 +3477,10 @@
       "availability": "commandable",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-14T15:55:30+00:00",
-      "last_seen_at": "2026-12-14T15:55:30+00:00"
+      "last_seen_at": "2026-12-14T15:55:30+00:00",
+      "published_at": "2026-12-14T13:41:41+00:00",
+      "modified_at": "2026-12-14T15:54:00+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3472,7 +3493,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "28d8a25062728eef"
+      "event_id": "28d8a25062728eef",
+      "published_at": "2026-12-14T13:43:29+00:00",
+      "modified_at": "2026-12-14T15:52:27+00:00",
+      "release_date": null
     },
     {
       "id": "239059",
@@ -3483,7 +3507,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "0962a972d611fc1b"
+      "event_id": "0962a972d611fc1b",
+      "published_at": "2026-12-14T13:43:11+00:00",
+      "modified_at": "2026-12-14T15:52:37+00:00",
+      "release_date": null
     },
     {
       "id": "239058",
@@ -3494,7 +3521,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "558ac940300bcd44"
+      "event_id": "558ac940300bcd44",
+      "published_at": "2026-12-14T13:42:54+00:00",
+      "modified_at": "2026-12-14T15:52:55+00:00",
+      "release_date": null
     },
     {
       "id": "239057",
@@ -3505,7 +3535,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "da7820f7df3cbeec"
+      "event_id": "da7820f7df3cbeec",
+      "published_at": "2026-12-14T13:42:35+00:00",
+      "modified_at": "2026-12-14T15:53:12+00:00",
+      "release_date": null
     },
     {
       "id": "239056",
@@ -3516,7 +3549,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "03e1d520e061dab0"
+      "event_id": "03e1d520e061dab0",
+      "published_at": "2026-12-14T13:42:12+00:00",
+      "modified_at": "2026-12-14T15:53:30+00:00",
+      "release_date": null
     },
     {
       "id": "239055",
@@ -3527,7 +3563,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "52850297c52698f7"
+      "event_id": "52850297c52698f7",
+      "published_at": "2026-12-14T13:41:58+00:00",
+      "modified_at": "2026-12-14T15:53:39+00:00",
+      "release_date": null
     },
     {
       "id": "239054",
@@ -3538,7 +3577,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "e0803a9635ce5be5"
+      "event_id": "e0803a9635ce5be5",
+      "published_at": "2026-12-14T13:41:41+00:00",
+      "modified_at": "2026-12-14T15:54:00+00:00",
+      "release_date": null
     }
   ],
   "sent": [
