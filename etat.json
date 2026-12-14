@@ -3485,20 +3485,6 @@
   },
   "pending": [
     {
-      "id": "239059",
-      "title": "Pokémon - Pack - 1 Pokébox Méga Nymphali ex 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tripack Équilibre Parfait (ME03) + 1 Portfolio Darkrai 9 pochettes - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-pokebox-mega-nymphali-ex-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tripack-equilibre-parfait-me03-1-portfolio-darkrai-9-pochettes-en-francais/",
-      "price": 84.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "0962a972d611fc1b",
-      "published_at": "2026-12-14T13:43:11+00:00",
-      "modified_at": "2026-12-14T15:52:37+00:00",
-      "release_date": null
-    },
-    {
       "id": "239058",
       "title": "Pokémon - Pack - 1 Coffret Premium Figurine Mew 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tin Box Poké Ball 2024 (visuel aléatoire) - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-coffret-premium-figurine-mew-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tin-box-poke-ball-2024-visuel-aleatoire-en-francais/",
@@ -3570,20 +3556,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "202178",
-      "title": "Pokémon - Pack - 1 Duopack ME04/ME05 + 1 Duopack Mystherbe/Ortide/Rafflésia + 1 Coffret Nymphali 30e Anniversaire - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-duopack-me04-me05-1-duopack-mystherbe-ortide-rafflesia-1-coffret-nymphali-30e-anniversaire-en-francais/",
-      "price": 74.99,
-      "availability": "commandable",
-      "item_category": "Duo-Pack Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-07T09:18:44+00:00",
-      "event_id": "32c98051d1592eb5",
-      "published_at": "2026-09-22T08:24:42+00:00",
-      "modified_at": "2026-10-07T09:00:52+00:00",
-      "release_date": null
-    },
     {
       "id": "147373",
       "title": "Pokémon - Duopack - Mystherbe/Ortide/Rafflésia - Mars 2026 - en français",
@@ -6365,6 +6337,20 @@
       "event_id": "28d8a25062728eef",
       "published_at": "2026-12-14T13:43:29+00:00",
       "modified_at": "2026-12-14T15:52:27+00:00",
+      "release_date": null
+    },
+    {
+      "id": "239059",
+      "title": "Pokémon - Pack - 1 Pokébox Méga Nymphali ex 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tripack Équilibre Parfait (ME03) + 1 Portfolio Darkrai 9 pochettes - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-pokebox-mega-nymphali-ex-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tripack-equilibre-parfait-me03-1-portfolio-darkrai-9-pochettes-en-francais/",
+      "price": 84.99,
+      "availability": "commandable",
+      "item_category": "Pack Produits",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-14T15:55:30+00:00",
+      "event_id": "0962a972d611fc1b",
+      "published_at": "2026-12-14T13:43:11+00:00",
+      "modified_at": "2026-12-14T15:52:37+00:00",
       "release_date": null
     }
   ],
