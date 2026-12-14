@@ -3485,20 +3485,6 @@
   },
   "pending": [
     {
-      "id": "239056",
-      "title": "Pokémon - Pack - 1 Mini-Tin 30e anniversaire + 1 Duopack Mystherbe/Ortide/Rafflésia (Mars 2026) - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-mini-tin-30e-anniversaire-1-duopack-mystherbe-ortide-rafflesia-mars-2026-en-francais/",
-      "price": 36.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "03e1d520e061dab0",
-      "published_at": "2026-12-14T13:42:12+00:00",
-      "modified_at": "2026-12-14T15:53:30+00:00",
-      "release_date": null
-    },
-    {
       "id": "239055",
       "title": "Pokémon - Pack - 1 Tripack Noadkoko 30e anniversaire + 1 Tin Box Poké Ball 2024 (visuel aléatoire) - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/tin-box-pokemon/pokemon-pack-1-tripack-noadkoko-30e-anniversaire-1-tin-box-poke-ball-2024-visuel-aleatoire-en-francais/",
@@ -3528,20 +3514,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "202173",
-      "title": "Pokémon - Pack - 1 ETB 30e Anniversaire + 1 Display ME03 Equilibre Parfait - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-pack-1-etb-30e-anniversaire-1-display-me03-equilibre-parfait-en-francais/",
-      "price": 349.99,
-      "availability": "commandable",
-      "item_category": "Coffret Dresseur d'Élite Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-07T09:39:53+00:00",
-      "event_id": "af80f766b0aa2c63",
-      "published_at": "2026-09-22T07:36:41+00:00",
-      "modified_at": "2026-10-07T09:28:37+00:00",
-      "release_date": null
-    },
     {
       "id": "204745",
       "title": "Pokémon - Pack - 1 Bundle 30e ans + 1 Coffret Méga-Amphinobi ex + 1 Bundle ME05 - en français",
@@ -6323,6 +6295,20 @@
       "event_id": "da7820f7df3cbeec",
       "published_at": "2026-12-14T13:42:35+00:00",
       "modified_at": "2026-12-14T15:53:12+00:00",
+      "release_date": null
+    },
+    {
+      "id": "239056",
+      "title": "Pokémon - Pack - 1 Mini-Tin 30e anniversaire + 1 Duopack Mystherbe/Ortide/Rafflésia (Mars 2026) - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-mini-tin-30e-anniversaire-1-duopack-mystherbe-ortide-rafflesia-mars-2026-en-francais/",
+      "price": 36.99,
+      "availability": "commandable",
+      "item_category": "Pack Produits",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-14T15:55:30+00:00",
+      "event_id": "03e1d520e061dab0",
+      "published_at": "2026-12-14T13:42:12+00:00",
+      "modified_at": "2026-12-14T15:53:30+00:00",
       "release_date": null
     }
   ],
