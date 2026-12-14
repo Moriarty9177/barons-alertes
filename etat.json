@@ -3483,37 +3483,8 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "239054",
-      "title": "Pokémon - Pack - 1 Bundle 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tripack Équilibre Parfait (ME03) + 1 Portfolio Héros Transcendants 9 pochettes - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-bundle-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tripack-equilibre-parfait-me03-1-portfolio-heros-transcendants-9-pochettes-en-francais/",
-      "price": 109.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "e0803a9635ce5be5",
-      "published_at": "2026-12-14T13:41:41+00:00",
-      "modified_at": "2026-12-14T15:54:00+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
-    {
-      "id": "202181",
-      "title": "Pokémon - Pack - 1 Duopack ME04/ME05 + 1 Mini-Tin ME03/ME04 + 1 Deck Combat Mewtwo ex Team Rocket + 1 Coffret Poster 30e Anniversaire - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-duopack-me04-me05-1-mini-tin-me03-me04-1-deck-combat-mewtwo-ex-team-rocket-1-coffret-poster-30e-anniversaire-en-francais/",
-      "price": 99.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-07T11:10:33+00:00",
-      "event_id": "e2b2e5f75b40ca6b",
-      "published_at": "2026-09-22T08:25:41+00:00",
-      "modified_at": "2026-10-07T11:06:58+00:00",
-      "release_date": null
-    },
     {
       "id": "202179",
       "title": "Pokémon - Pack - 1 Bundle Nuit Noire ME05 + 1 Deck Combat Mewtwo ex Team Rocket + 1 Coffret Poster 30e Anniversaire - en français",
@@ -6295,6 +6266,20 @@
       "event_id": "52850297c52698f7",
       "published_at": "2026-12-14T13:41:58+00:00",
       "modified_at": "2026-12-14T15:53:39+00:00",
+      "release_date": null
+    },
+    {
+      "id": "239054",
+      "title": "Pokémon - Pack - 1 Bundle 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tripack Équilibre Parfait (ME03) + 1 Portfolio Héros Transcendants 9 pochettes - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-bundle-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tripack-equilibre-parfait-me03-1-portfolio-heros-transcendants-9-pochettes-en-francais/",
+      "price": 109.99,
+      "availability": "commandable",
+      "item_category": "Pack Produits",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-14T15:55:30+00:00",
+      "event_id": "e0803a9635ce5be5",
+      "published_at": "2026-12-14T13:41:41+00:00",
+      "modified_at": "2026-12-14T15:54:00+00:00",
       "release_date": null
     }
   ],
