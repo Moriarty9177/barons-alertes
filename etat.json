@@ -3485,20 +3485,6 @@
   },
   "pending": [
     {
-      "id": "239058",
-      "title": "Pokémon - Pack - 1 Coffret Premium Figurine Mew 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tin Box Poké Ball 2024 (visuel aléatoire) - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-coffret-premium-figurine-mew-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tin-box-poke-ball-2024-visuel-aleatoire-en-francais/",
-      "price": 99.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-14T15:55:30+00:00",
-      "event_id": "558ac940300bcd44",
-      "published_at": "2026-12-14T13:42:54+00:00",
-      "modified_at": "2026-12-14T15:52:55+00:00",
-      "release_date": null
-    },
-    {
       "id": "239057",
       "title": "Pokémon - Pack - 1 Portfolio 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tin Box Poké Ball 2024 (visuel aléatoire) - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-portfolio-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tin-box-poke-ball-2024-visuel-aleatoire-en-francais/",
@@ -3556,20 +3542,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "147373",
-      "title": "Pokémon - Duopack - Mystherbe/Ortide/Rafflésia - Mars 2026 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-duopack-mystherbe-ortide-rafflesia-mars-2026-en-francais/",
-      "price": 13.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-07T09:18:44+00:00",
-      "event_id": "7e5b953b6261d4b4",
-      "published_at": "2026-02-23T11:13:53+00:00",
-      "modified_at": "2026-10-07T09:01:10+00:00",
-      "release_date": null
-    },
     {
       "id": "204621",
       "title": "Pokémon - Pack - 1 ETB 30e ans + 1 Coffret Méga-Amphinobi ex + 1 Bundle ME05 + 1 Deck Mewtwo ex + 1 Duopack ME04/ME05 - en français",
@@ -6351,6 +6323,20 @@
       "event_id": "0962a972d611fc1b",
       "published_at": "2026-12-14T13:43:11+00:00",
       "modified_at": "2026-12-14T15:52:37+00:00",
+      "release_date": null
+    },
+    {
+      "id": "239058",
+      "title": "Pokémon - Pack - 1 Coffret Premium Figurine Mew 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tin Box Poké Ball 2024 (visuel aléatoire) - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-coffret-premium-figurine-mew-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tin-box-poke-ball-2024-visuel-aleatoire-en-francais/",
+      "price": 99.99,
+      "availability": "commandable",
+      "item_category": "Pack Produits",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-14T15:55:30+00:00",
+      "event_id": "558ac940300bcd44",
+      "published_at": "2026-12-14T13:42:54+00:00",
+      "modified_at": "2026-12-14T15:52:55+00:00",
       "release_date": null
     }
   ],
