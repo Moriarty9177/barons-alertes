@@ -3516,7 +3516,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-15T15:30:49+00:00",
-      "last_seen_at": "2026-12-15T15:30:49+00:00"
+      "last_seen_at": "2026-12-15T15:30:49+00:00",
+      "published_at": "2026-12-15T15:27:15+00:00",
+      "modified_at": null,
+      "release_date": null
     },
     "239491": {
       "id": "239491",
@@ -3526,7 +3529,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-15T15:30:49+00:00",
-      "last_seen_at": "2026-12-15T15:30:49+00:00"
+      "last_seen_at": "2026-12-15T15:30:49+00:00",
+      "published_at": "2026-12-15T15:27:06+00:00",
+      "modified_at": null,
+      "release_date": null
     },
     "239492": {
       "id": "239492",
@@ -3536,7 +3542,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-15T15:30:49+00:00",
-      "last_seen_at": "2026-12-15T15:30:49+00:00"
+      "last_seen_at": "2026-12-15T15:30:49+00:00",
+      "published_at": "2026-12-15T15:26:34+00:00",
+      "modified_at": null,
+      "release_date": null
     }
   },
   "pending": [
@@ -3549,7 +3558,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-15T15:30:49+00:00",
-      "event_id": "b0830e2cd7b5381f"
+      "event_id": "b0830e2cd7b5381f",
+      "published_at": "2026-12-15T15:27:15+00:00",
+      "modified_at": null,
+      "release_date": null
     },
     {
       "id": "239491",
@@ -3560,7 +3572,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-15T15:30:49+00:00",
-      "event_id": "a25d5de3863cbdd8"
+      "event_id": "a25d5de3863cbdd8",
+      "published_at": "2026-12-15T15:27:06+00:00",
+      "modified_at": null,
+      "release_date": null
     },
     {
       "id": "239492",
@@ -3571,7 +3586,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-15T15:30:49+00:00",
-      "event_id": "10ee5189775a8c77"
+      "event_id": "10ee5189775a8c77",
+      "published_at": "2026-12-15T15:26:34+00:00",
+      "modified_at": null,
+      "release_date": null
     }
   ],
   "sent": [
