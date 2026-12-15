@@ -3550,20 +3550,6 @@
   },
   "pending": [
     {
-      "id": "239491",
-      "title": "Pokémon - Pack - 1 Tripack Lucario 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-tripack-lucario-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-en-francais/",
-      "price": 44.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-15T15:30:49+00:00",
-      "event_id": "a25d5de3863cbdd8",
-      "published_at": "2026-12-15T15:27:06+00:00",
-      "modified_at": null,
-      "release_date": null
-    },
-    {
       "id": "239492",
       "title": "Pokémon - Pack - 1 Pokébox Méga Nymphali ex 30e anniversaire + 1 Tin Box Poké Ball 2024 (visuel aléatoire) - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-pokebox-mega-nymphali-ex-30e-anniversaire-1-tin-box-poke-ball-2024-visuel-aleatoire-en-francais/",
@@ -3579,20 +3565,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "207776",
-      "title": "Pokémon - Pack - 1 Bundle 30e ans Célébration + 2 Duopack ME04/ME05 + 2 Booster Blister ME04 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-bundle-30e-ans-celebration-2-duopack-me04-me05-2-booster-blister-me04-en-francais/",
-      "price": 119.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-07T14:10:35+00:00",
-      "event_id": "4248bcfa72f9e546",
-      "published_at": "2026-10-07T10:44:15+00:00",
-      "modified_at": "2026-10-07T14:05:59+00:00",
-      "release_date": null
-    },
     {
       "id": "202620",
       "title": "Pokémon - Bundle - Règne Delta - ME06 : 6 Boosters - en français",
@@ -6373,6 +6345,20 @@
       "observed_at": "2026-12-15T15:30:49+00:00",
       "event_id": "b0830e2cd7b5381f",
       "published_at": "2026-12-15T15:27:15+00:00",
+      "modified_at": null,
+      "release_date": null
+    },
+    {
+      "id": "239491",
+      "title": "Pokémon - Pack - 1 Tripack Lucario 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-tripack-lucario-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-en-francais/",
+      "price": 44.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-15T15:30:49+00:00",
+      "event_id": "a25d5de3863cbdd8",
+      "published_at": "2026-12-15T15:27:06+00:00",
       "modified_at": null,
       "release_date": null
     }
