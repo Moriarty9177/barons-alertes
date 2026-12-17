@@ -3581,7 +3581,10 @@
       "availability": "commandable",
       "item_category": "Bundle Pokémon",
       "first_seen_at": "2026-12-17T11:05:34+00:00",
-      "last_seen_at": "2026-12-17T11:05:34+00:00"
+      "last_seen_at": "2026-12-17T11:05:34+00:00",
+      "published_at": "2026-12-15T08:30:37+00:00",
+      "modified_at": "2026-12-17T11:02:10+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3594,7 +3597,10 @@
       "item_category": "Bundle Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-17T11:05:34+00:00",
-      "event_id": "68dd2ac345a7e816"
+      "event_id": "68dd2ac345a7e816",
+      "published_at": "2026-12-15T08:30:37+00:00",
+      "modified_at": "2026-12-17T11:02:10+00:00",
+      "release_date": null
     }
   ],
   "sent": [
