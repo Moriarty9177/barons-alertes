@@ -3706,20 +3706,6 @@
   },
   "pending": [
     {
-      "id": "242201",
-      "title": "Pokémon - Tin Cube (aléatoire) - Méga-Évolution - 2027 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/pokebox-pokemon/pokemon-tin-cube-aleatoire-mega-evolution-2027-en-francais/",
-      "price": 22.99,
-      "availability": "precommande",
-      "item_category": "Tin-Box Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-22T16:45:35+00:00",
-      "event_id": "63fd10f9bb1ab88f",
-      "published_at": "2026-12-22T14:40:31+00:00",
-      "modified_at": "2026-12-22T16:45:16+00:00",
-      "release_date": null
-    },
-    {
       "id": "242200",
       "title": "Pokémon - Duopack - Libégon, Muplodocus et Ékaïser - Mars 2027 - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-duopack-libegon-muplodocus-et-ekaiser-mars-2027-en-francais/",
@@ -3833,20 +3819,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "207698",
-      "title": "Pokémon - Display- NO SHRINK (sans film) - 30e - M6a - en japonais",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-display-no-shrink-sans-film-30e-m6a-en-japonais/",
-      "price": 199.99,
-      "availability": "commandable",
-      "item_category": "Display Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-09T09:20:37+00:00",
-      "event_id": "aa94ec9f0df947cd",
-      "published_at": "2026-10-07T08:15:12+00:00",
-      "modified_at": "2026-10-09T09:19:34+00:00",
-      "release_date": null
-    },
     {
       "id": "207690",
       "title": "Pokémon - Deck Premium - 30e - Noctali ex & Mentali ex - en japonais",
@@ -6628,6 +6600,20 @@
       "event_id": "68dd2ac345a7e816",
       "published_at": "2026-12-15T08:30:37+00:00",
       "modified_at": "2026-12-17T11:02:10+00:00",
+      "release_date": null
+    },
+    {
+      "id": "242201",
+      "title": "Pokémon - Tin Cube (aléatoire) - Méga-Évolution - 2027 - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/pokebox-pokemon/pokemon-tin-cube-aleatoire-mega-evolution-2027-en-francais/",
+      "price": 22.99,
+      "availability": "precommande",
+      "item_category": "Tin-Box Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-22T16:45:35+00:00",
+      "event_id": "63fd10f9bb1ab88f",
+      "published_at": "2026-12-22T14:40:31+00:00",
+      "modified_at": "2026-12-22T16:45:16+00:00",
       "release_date": null
     }
   ],
