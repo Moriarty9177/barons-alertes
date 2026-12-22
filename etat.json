@@ -3706,20 +3706,6 @@
   },
   "pending": [
     {
-      "id": "242193",
-      "title": "Pokémon - Bundle - Poings Fluides - ME07 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/bundle-pokemon/pokemon-bundle-poings-fluides-me07-en-francais/",
-      "price": 42.99,
-      "availability": "precommande",
-      "item_category": "Bundle Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-22T16:45:35+00:00",
-      "event_id": "055a29cb2bc957cd",
-      "published_at": "2026-12-22T14:39:36+00:00",
-      "modified_at": "2026-12-22T16:44:56+00:00",
-      "release_date": null
-    },
-    {
       "id": "242192",
       "title": "Pokémon - Tripack - Poings Fluides - ME07 - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/tripack-pokemon/pokemon-tripack-poings-fluides-me07-en-francais/",
@@ -3777,20 +3763,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "190409",
-      "title": "Pokémon - Figurine - Battle Feature Figure - Salarsen",
-      "url": "https://lecoindesbarons.com/tradingcard-game/produits-derives/figurine-pokemon/pokemon-figurine-battle-feature-figure-salarsen/",
-      "price": 13.99,
-      "availability": "commandable",
-      "item_category": "Figurine - Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-09T12:01:06+00:00",
-      "event_id": "6ed871ed389758d5",
-      "published_at": "2026-08-06T13:10:30+00:00",
-      "modified_at": "2026-10-09T12:00:26+00:00",
-      "release_date": null
-    },
     {
       "id": "175915",
       "title": "Pokémon - Bundle - Chaos Ascendant - ME04 - en anglais",
@@ -6572,6 +6544,20 @@
       "event_id": "03b4b25da8e4efc9",
       "published_at": "2026-12-22T14:39:48+00:00",
       "modified_at": "2026-12-22T16:44:27+00:00",
+      "release_date": null
+    },
+    {
+      "id": "242193",
+      "title": "Pokémon - Bundle - Poings Fluides - ME07 - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/bundle-pokemon/pokemon-bundle-poings-fluides-me07-en-francais/",
+      "price": 42.99,
+      "availability": "precommande",
+      "item_category": "Bundle Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-22T16:45:35+00:00",
+      "event_id": "055a29cb2bc957cd",
+      "published_at": "2026-12-22T14:39:36+00:00",
+      "modified_at": "2026-12-22T16:44:56+00:00",
       "release_date": null
     }
   ],
