@@ -3706,20 +3706,6 @@
   },
   "pending": [
     {
-      "id": "242198",
-      "title": "Pokémon - Pokébox (aléatoire) - Charge Héroïque - Février 2027 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/pokebox-pokemon/pokemon-pokebox-aleatoire-charge-heroique-fevrier-2027-en-francais/",
-      "price": 29.99,
-      "availability": "precommande",
-      "item_category": "Tin-Box Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-22T16:45:35+00:00",
-      "event_id": "660b31ba1090fbd4",
-      "published_at": "2026-12-22T14:40:08+00:00",
-      "modified_at": "2026-12-22T16:44:33+00:00",
-      "release_date": null
-    },
-    {
       "id": "242195",
       "title": "Pokémon - ETB - Poings Fluides - ME07 - Coffret Dresseur d'Élite - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-etb-poings-fluides-me07-coffret-dresseur-delite-en-francais/",
@@ -3805,20 +3791,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "202612",
-      "title": "Pokémon - Bundle - 30e Anniversaire - 6 Boosters - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/bundle-pokemon/pokemon-bundle-30e-anniversaire-6-boosters-en-francais/",
-      "price": 79.99,
-      "availability": "commandable",
-      "item_category": "Bundle Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-09T09:50:37+00:00",
-      "event_id": "1464ccd19f8e50d8",
-      "published_at": "2026-09-23T14:34:46+00:00",
-      "modified_at": "2026-10-09T09:49:59+00:00",
-      "release_date": null
-    },
     {
       "id": "207797",
       "title": "Pokémon - Coffret Collection Premium - Méga-Zygarde Ex - en anglais",
@@ -6600,6 +6572,20 @@
       "event_id": "28e862e089344393",
       "published_at": "2026-12-22T14:40:24+00:00",
       "modified_at": "2026-12-22T16:45:22+00:00",
+      "release_date": null
+    },
+    {
+      "id": "242198",
+      "title": "Pokémon - Pokébox (aléatoire) - Charge Héroïque - Février 2027 - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/pokebox-pokemon/pokemon-pokebox-aleatoire-charge-heroique-fevrier-2027-en-francais/",
+      "price": 29.99,
+      "availability": "precommande",
+      "item_category": "Tin-Box Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-22T16:45:35+00:00",
+      "event_id": "660b31ba1090fbd4",
+      "published_at": "2026-12-22T14:40:08+00:00",
+      "modified_at": "2026-12-22T16:44:33+00:00",
       "release_date": null
     }
   ],
