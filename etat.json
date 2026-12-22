@@ -3706,20 +3706,6 @@
   },
   "pending": [
     {
-      "id": "242189",
-      "title": "Pokémon - Coffret - Pokémon Day 2027 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-pokemon-day-2027-en-francais/",
-      "price": 24.99,
-      "availability": "precommande",
-      "item_category": "Coffrets Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-22T16:45:35+00:00",
-      "event_id": "e9cd0c80eaedc601",
-      "published_at": "2026-12-22T14:39:10+00:00",
-      "modified_at": "2026-12-22T16:44:23+00:00",
-      "release_date": null
-    },
-    {
       "id": "242188",
       "title": "Pokémon - Mini-Tin (aléatoire) - Eaux Extraordinaires - 2027 - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/mini-tin-pokemon/pokemon-mini-tin-aleatoire-eaux-extraordinaires-2027-en-francais/",
@@ -3735,20 +3721,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "162390",
-      "title": "Pokémon - Pack - 1 Display + 1 ETB – Chaos Ascendant - ME04 – en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-pack-1-display-1-etb-chaos-ascendant-me04-en-francais/",
-      "price": 272.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-09T12:01:06+00:00",
-      "event_id": "8c2ab6485209f729",
-      "published_at": "2026-04-23T08:25:45+00:00",
-      "modified_at": "2026-10-09T11:56:25+00:00",
-      "release_date": null
-    },
     {
       "id": "14671",
       "title": "Pokémon - Deck de Combat - Victini - en français",
@@ -6530,6 +6502,20 @@
       "event_id": "836b66e4feac822f",
       "published_at": "2026-12-22T14:39:16+00:00",
       "modified_at": "2026-12-22T16:44:45+00:00",
+      "release_date": null
+    },
+    {
+      "id": "242189",
+      "title": "Pokémon - Coffret - Pokémon Day 2027 - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-pokemon-day-2027-en-francais/",
+      "price": 24.99,
+      "availability": "precommande",
+      "item_category": "Coffrets Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-22T16:45:35+00:00",
+      "event_id": "e9cd0c80eaedc601",
+      "published_at": "2026-12-22T14:39:10+00:00",
+      "modified_at": "2026-12-22T16:44:23+00:00",
       "release_date": null
     }
   ],
