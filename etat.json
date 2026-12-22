@@ -3706,20 +3706,6 @@
   },
   "pending": [
     {
-      "id": "242200",
-      "title": "Pokémon - Duopack - Libégon, Muplodocus et Ékaïser - Mars 2027 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-duopack-libegon-muplodocus-et-ekaiser-mars-2027-en-francais/",
-      "price": 13.99,
-      "availability": "precommande",
-      "item_category": "Duo-Pack Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-22T16:45:35+00:00",
-      "event_id": "28e862e089344393",
-      "published_at": "2026-12-22T14:40:24+00:00",
-      "modified_at": "2026-12-22T16:45:22+00:00",
-      "release_date": null
-    },
-    {
       "id": "242198",
       "title": "Pokémon - Pokébox (aléatoire) - Charge Héroïque - Février 2027 - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/pokebox-pokemon/pokemon-pokebox-aleatoire-charge-heroique-fevrier-2027-en-francais/",
@@ -3819,20 +3805,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "207690",
-      "title": "Pokémon - Deck Premium - 30e - Noctali ex & Mentali ex - en japonais",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-premium-30e-noctali-ex-mentali-ex-en-japonais/",
-      "price": 229.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-09T09:20:37+00:00",
-      "event_id": "8571548e0aea94c5",
-      "published_at": "2026-10-07T08:02:56+00:00",
-      "modified_at": "2026-10-09T09:19:19+00:00",
-      "release_date": null
-    },
     {
       "id": "202612",
       "title": "Pokémon - Bundle - 30e Anniversaire - 6 Boosters - en français",
@@ -6614,6 +6586,20 @@
       "event_id": "63fd10f9bb1ab88f",
       "published_at": "2026-12-22T14:40:31+00:00",
       "modified_at": "2026-12-22T16:45:16+00:00",
+      "release_date": null
+    },
+    {
+      "id": "242200",
+      "title": "Pokémon - Duopack - Libégon, Muplodocus et Ékaïser - Mars 2027 - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-duopack-libegon-muplodocus-et-ekaiser-mars-2027-en-francais/",
+      "price": 13.99,
+      "availability": "precommande",
+      "item_category": "Duo-Pack Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-22T16:45:35+00:00",
+      "event_id": "28e862e089344393",
+      "published_at": "2026-12-22T14:40:24+00:00",
+      "modified_at": "2026-12-22T16:45:22+00:00",
       "release_date": null
     }
   ],
