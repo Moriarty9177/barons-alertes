@@ -3756,37 +3756,8 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "242643",
-      "title": "Pokémon - Pack - 1 ETB Poings Fluides (ME07) + 1 Display Poings Fluides (ME07) - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-pack-1-etb-poings-fluides-me07-1-display-poings-fluides-me07-en-francais/",
-      "price": 305.99,
-      "availability": "precommande",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-23T13:10:30+00:00",
-      "event_id": "55a68dc18dad5fb6",
-      "published_at": "2026-12-23T12:47:01+00:00",
-      "modified_at": "2026-12-23T13:07:05+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
-    {
-      "id": "209752",
-      "title": "Pokémon - Pack - 1 Pokébox Amphinobi 30e ans + 1 Deck Combat de Ligue Lucario + 1 Portfolio Lucario - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-pack-1-pokebox-amphinobi-30e-ans-1-deck-combat-de-ligue-lucario-1-portfolio-lucario-en-francais/",
-      "price": 94.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-13T08:01:07+00:00",
-      "event_id": "891ef5565bf1dc50",
-      "published_at": "2026-10-12T10:18:05+00:00",
-      "modified_at": "2026-10-13T07:55:28+00:00",
-      "release_date": null
-    },
     {
       "id": "209751",
       "title": "Pokémon - Pack - 1 Coffret Poster 30e ans + 1 Deck Mewtwo ex de la Team Rocket + 1 Portfolio Salamèche avec 1 Booster ME04 - en français",
@@ -6568,6 +6539,20 @@
       "event_id": "0c269eea588a69b8",
       "published_at": "2026-12-23T12:47:06+00:00",
       "modified_at": "2026-12-23T13:07:00+00:00",
+      "release_date": null
+    },
+    {
+      "id": "242643",
+      "title": "Pokémon - Pack - 1 ETB Poings Fluides (ME07) + 1 Display Poings Fluides (ME07) - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-pack-1-etb-poings-fluides-me07-1-display-poings-fluides-me07-en-francais/",
+      "price": 305.99,
+      "availability": "precommande",
+      "item_category": "Pack Produits",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-23T13:10:30+00:00",
+      "event_id": "55a68dc18dad5fb6",
+      "published_at": "2026-12-23T12:47:01+00:00",
+      "modified_at": "2026-12-23T13:07:05+00:00",
       "release_date": null
     }
   ],
