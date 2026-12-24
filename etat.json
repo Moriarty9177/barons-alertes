@@ -3797,20 +3797,6 @@
   },
   "pending": [
     {
-      "id": "95066",
-      "title": "Pokémon - Deck des Championnats du Monde 2024 Honolulu - Jesse Parker - the ‘Don - en Français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-des-championnats-du-monde-2024-honolulu-jesse-parker-the-don-en-francais/",
-      "price": 16.19,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-24T08:10:33+00:00",
-      "event_id": "0d389447e1178db4",
-      "published_at": "2025-08-12T11:36:49+00:00",
-      "modified_at": "2026-12-24T08:06:16+00:00",
-      "release_date": null
-    },
-    {
       "id": "54922",
       "title": "Pokémon - Deck des Championnats du Monde 2023 - Tord Reklev - Psychic Elegance",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-des-championnats-du-monde-2023-tord-reklev-psychic-elegance/",
@@ -3840,20 +3826,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "209751",
-      "title": "Pokémon - Pack - 1 Coffret Poster 30e ans + 1 Deck Mewtwo ex de la Team Rocket + 1 Portfolio Salamèche avec 1 Booster ME04 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-coffret-poster-30e-ans-1-deck-mewtwo-ex-de-la-team-rocket-1-portfolio-salameche-avec-1-booster-me04-en-francais/",
-      "price": 89.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-13T08:01:07+00:00",
-      "event_id": "0dda1b5885455538",
-      "published_at": "2026-10-12T10:17:11+00:00",
-      "modified_at": "2026-10-13T07:55:33+00:00",
-      "release_date": null
-    },
     {
       "id": "189449",
       "title": "Pokémon - ETB - Nuit Noire - ME05 - Coffret Dresseur d'Elite en français (scellage abîmé)",
@@ -6635,6 +6607,20 @@
       "event_id": "55a68dc18dad5fb6",
       "published_at": "2026-12-23T12:47:01+00:00",
       "modified_at": "2026-12-23T13:07:05+00:00",
+      "release_date": null
+    },
+    {
+      "id": "95066",
+      "title": "Pokémon - Deck des Championnats du Monde 2024 Honolulu - Jesse Parker - the ‘Don - en Français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-des-championnats-du-monde-2024-honolulu-jesse-parker-the-don-en-francais/",
+      "price": 16.19,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-24T08:10:33+00:00",
+      "event_id": "0d389447e1178db4",
+      "published_at": "2025-08-12T11:36:49+00:00",
+      "modified_at": "2026-12-24T08:06:16+00:00",
       "release_date": null
     }
   ],
