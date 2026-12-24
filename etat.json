@@ -3823,20 +3823,6 @@
   },
   "pending": [
     {
-      "id": "93749",
-      "title": "Pokémon - ETB - Méga-Évolution - Méga-Lucario - ME01 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-coffret-dresseur-delite-mega-lucario-m1l-etb-en-francais/",
-      "price": 119.99,
-      "availability": "commandable",
-      "item_category": "Coffret Dresseur d'Élite Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-24T08:35:34+00:00",
-      "event_id": "3cf810b2d0635736",
-      "published_at": "2025-08-01T16:48:04+00:00",
-      "modified_at": "2026-12-24T08:33:14+00:00",
-      "release_date": null
-    },
-    {
       "id": "93746",
       "title": "Pokémon - ETB - Méga-Évolution - Méga-Gardevoir - ME01 - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-coffret-dresseur-delite-mega-gardevoir-m1l-etb-en-francais/",
@@ -3852,20 +3838,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "176254",
-      "title": "Pokémon - ETB - Equilibre Parfait - ME03 - Coffret Dresseur d’Elite en français (scellage abîmé)",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-etb-equilibre-parfait-me03-coffret-dresseur-delite-en-francais-scellage-abime/",
-      "price": 49.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-14T09:10:36+00:00",
-      "event_id": "08a3a9ca87380ccb",
-      "published_at": "2026-06-10T08:43:38+00:00",
-      "modified_at": "2026-10-14T09:09:49+00:00",
-      "release_date": null
-    },
     {
       "id": "174565",
       "title": "Pokémon - Booster - Nuit Noire - ME05 - en français",
@@ -6647,6 +6619,20 @@
       "event_id": "763457f1beb1c2dd",
       "published_at": "2023-10-06T16:08:10+00:00",
       "modified_at": "2026-12-24T08:06:26+00:00",
+      "release_date": null
+    },
+    {
+      "id": "93749",
+      "title": "Pokémon - ETB - Méga-Évolution - Méga-Lucario - ME01 - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-coffret-dresseur-delite-mega-lucario-m1l-etb-en-francais/",
+      "price": 119.99,
+      "availability": "commandable",
+      "item_category": "Coffret Dresseur d'Élite Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-24T08:35:34+00:00",
+      "event_id": "3cf810b2d0635736",
+      "published_at": "2025-08-01T16:48:04+00:00",
+      "modified_at": "2026-12-24T08:33:14+00:00",
       "release_date": null
     }
   ],
