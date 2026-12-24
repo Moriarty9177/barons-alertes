@@ -3797,20 +3797,6 @@
   },
   "pending": [
     {
-      "id": "54922",
-      "title": "Pokémon - Deck des Championnats du Monde 2023 - Tord Reklev - Psychic Elegance",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-des-championnats-du-monde-2023-tord-reklev-psychic-elegance/",
-      "price": 17.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-24T08:10:33+00:00",
-      "event_id": "8fa1ab3acaf8c6c5",
-      "published_at": "2024-06-04T16:12:45+00:00",
-      "modified_at": "2026-12-24T08:06:25+00:00",
-      "release_date": null
-    },
-    {
       "id": "41562",
       "title": "Deck Combat Pokémon - Lucario-ex",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/deck-combat-pokemon-lucario-ex/",
@@ -3826,20 +3812,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "189449",
-      "title": "Pokémon - ETB - Nuit Noire - ME05 - Coffret Dresseur d'Elite en français (scellage abîmé)",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-etb-nuit-noire-me05-coffret-dresseur-delite-en-francais-scellage-abime/",
-      "price": 69.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-14T09:10:36+00:00",
-      "event_id": "0e086f6d196158e0",
-      "published_at": "2026-08-03T14:56:41+00:00",
-      "modified_at": "2026-10-14T09:09:55+00:00",
-      "release_date": null
-    },
     {
       "id": "176249",
       "title": "Pokémon - Display - Equilibre Parfait - ME03 - Boite de 36 boosters en français (scellage abîmé)",
@@ -6621,6 +6593,20 @@
       "event_id": "0d389447e1178db4",
       "published_at": "2025-08-12T11:36:49+00:00",
       "modified_at": "2026-12-24T08:06:16+00:00",
+      "release_date": null
+    },
+    {
+      "id": "54922",
+      "title": "Pokémon - Deck des Championnats du Monde 2023 - Tord Reklev - Psychic Elegance",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-des-championnats-du-monde-2023-tord-reklev-psychic-elegance/",
+      "price": 17.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-24T08:10:33+00:00",
+      "event_id": "8fa1ab3acaf8c6c5",
+      "published_at": "2024-06-04T16:12:45+00:00",
+      "modified_at": "2026-12-24T08:06:25+00:00",
       "release_date": null
     }
   ],
