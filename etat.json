@@ -3821,37 +3821,8 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "93746",
-      "title": "Pokémon - ETB - Méga-Évolution - Méga-Gardevoir - ME01 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-coffret-dresseur-delite-mega-gardevoir-m1l-etb-en-francais/",
-      "price": 119.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-24T08:35:34+00:00",
-      "event_id": "b00a3dff8d864108",
-      "published_at": "2025-08-01T16:46:09+00:00",
-      "modified_at": "2026-12-24T08:33:17+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
-    {
-      "id": "174565",
-      "title": "Pokémon - Booster - Nuit Noire - ME05 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-booster-nuit-noire-me05-en-francais/",
-      "price": 6.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-14T09:10:36+00:00",
-      "event_id": "cf4f2c592563fb5f",
-      "published_at": "2026-06-04T15:36:07+00:00",
-      "modified_at": "2026-10-14T09:08:40+00:00",
-      "release_date": null
-    },
     {
       "id": "93735",
       "title": "Pokémon - Booster Blister - Méga Evolution - ME01 - en français",
@@ -6633,6 +6604,20 @@
       "event_id": "3cf810b2d0635736",
       "published_at": "2025-08-01T16:48:04+00:00",
       "modified_at": "2026-12-24T08:33:14+00:00",
+      "release_date": null
+    },
+    {
+      "id": "93746",
+      "title": "Pokémon - ETB - Méga-Évolution - Méga-Gardevoir - ME01 - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-coffret-dresseur-delite-mega-gardevoir-m1l-etb-en-francais/",
+      "price": 119.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-24T08:35:34+00:00",
+      "event_id": "b00a3dff8d864108",
+      "published_at": "2025-08-01T16:46:09+00:00",
+      "modified_at": "2026-12-24T08:33:17+00:00",
       "release_date": null
     }
   ],
