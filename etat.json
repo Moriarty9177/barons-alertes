@@ -3802,7 +3802,10 @@
       "availability": "commandable",
       "item_category": "Coffret Dresseur d'Élite Pokémon",
       "first_seen_at": "2026-12-24T08:35:34+00:00",
-      "last_seen_at": "2026-12-24T08:35:34+00:00"
+      "last_seen_at": "2026-12-24T08:35:34+00:00",
+      "published_at": "2025-08-01T16:48:04+00:00",
+      "modified_at": "2026-12-24T08:33:14+00:00",
+      "release_date": null
     },
     "93746": {
       "id": "93746",
@@ -3812,7 +3815,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-24T08:35:34+00:00",
-      "last_seen_at": "2026-12-24T08:35:34+00:00"
+      "last_seen_at": "2026-12-24T08:35:34+00:00",
+      "published_at": "2025-08-01T16:46:09+00:00",
+      "modified_at": "2026-12-24T08:33:17+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3825,7 +3831,10 @@
       "item_category": "Coffret Dresseur d'Élite Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-24T08:35:34+00:00",
-      "event_id": "3cf810b2d0635736"
+      "event_id": "3cf810b2d0635736",
+      "published_at": "2025-08-01T16:48:04+00:00",
+      "modified_at": "2026-12-24T08:33:14+00:00",
+      "release_date": null
     },
     {
       "id": "93746",
@@ -3836,7 +3845,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-24T08:35:34+00:00",
-      "event_id": "b00a3dff8d864108"
+      "event_id": "b00a3dff8d864108",
+      "published_at": "2025-08-01T16:46:09+00:00",
+      "modified_at": "2026-12-24T08:33:17+00:00",
+      "release_date": null
     }
   ],
   "sent": [
