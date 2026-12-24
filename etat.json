@@ -3795,37 +3795,8 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "41562",
-      "title": "Deck Combat Pokémon - Lucario-ex",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/deck-combat-pokemon-lucario-ex/",
-      "price": 12.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-24T08:10:33+00:00",
-      "event_id": "763457f1beb1c2dd",
-      "published_at": "2023-10-06T16:08:10+00:00",
-      "modified_at": "2026-12-24T08:06:26+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
-    {
-      "id": "176249",
-      "title": "Pokémon - Display - Equilibre Parfait - ME03 - Boite de 36 boosters en français (scellage abîmé)",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-display-equilibre-parfait-me03-boite-de-36-boosters-en-francais-scellage-abime/",
-      "price": 189.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-14T09:10:36+00:00",
-      "event_id": "ec4b6165c6315fd3",
-      "published_at": "2026-06-11T09:21:45+00:00",
-      "modified_at": "2026-10-14T09:09:46+00:00",
-      "release_date": null
-    },
     {
       "id": "176254",
       "title": "Pokémon - ETB - Equilibre Parfait - ME03 - Coffret Dresseur d’Elite en français (scellage abîmé)",
@@ -6607,6 +6578,20 @@
       "event_id": "8fa1ab3acaf8c6c5",
       "published_at": "2024-06-04T16:12:45+00:00",
       "modified_at": "2026-12-24T08:06:25+00:00",
+      "release_date": null
+    },
+    {
+      "id": "41562",
+      "title": "Deck Combat Pokémon - Lucario-ex",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/deck-combat-pokemon-lucario-ex/",
+      "price": 12.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-24T08:10:33+00:00",
+      "event_id": "763457f1beb1c2dd",
+      "published_at": "2023-10-06T16:08:10+00:00",
+      "modified_at": "2026-12-24T08:06:26+00:00",
       "release_date": null
     }
   ],
