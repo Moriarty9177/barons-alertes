@@ -3828,7 +3828,10 @@
       "availability": "precommande",
       "item_category": "Pack Produits",
       "first_seen_at": "2026-12-28T16:00:47+00:00",
-      "last_seen_at": "2026-12-28T16:00:47+00:00"
+      "last_seen_at": "2026-12-28T16:00:47+00:00",
+      "published_at": "2026-12-28T15:56:19+00:00",
+      "modified_at": "2026-12-28T15:56:20+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3841,7 +3844,10 @@
       "item_category": "Pack Produits",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-28T16:00:47+00:00",
-      "event_id": "26e72633f9b87529"
+      "event_id": "26e72633f9b87529",
+      "published_at": "2026-12-28T15:56:19+00:00",
+      "modified_at": "2026-12-28T15:56:20+00:00",
+      "release_date": null
     }
   ],
   "sent": [
