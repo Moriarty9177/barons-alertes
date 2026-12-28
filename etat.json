@@ -3834,37 +3834,8 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "244567",
-      "title": "Pokémon - Pack - 1 Display Poings Fluides (ME07) + 1 ETB Poings Fluides (ME07) + 1 Bundle Poings Fluides (ME07) + 2 Tripack Poings Fluides (ME07) - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-pack-1-display-poings-fluides-me07-1-etb-poings-fluides-me07-1-bundle-poings-fluides-me07-2-tripack-poings-fluides-me07-en-francais/",
-      "price": 399.99,
-      "availability": "precommande",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-28T16:00:47+00:00",
-      "event_id": "26e72633f9b87529",
-      "published_at": "2026-12-28T15:56:19+00:00",
-      "modified_at": "2026-12-28T15:56:20+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
-    {
-      "id": "93735",
-      "title": "Pokémon - Booster Blister - Méga Evolution - ME01 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-booster-blister-mega-evolution-m1l-en-francais/",
-      "price": 8.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-14T09:10:36+00:00",
-      "event_id": "fa29630b395735b1",
-      "published_at": "2025-08-01T16:41:00+00:00",
-      "modified_at": "2026-10-14T09:08:30+00:00",
-      "release_date": null
-    },
     {
       "id": "210530",
       "title": "Pokémon - Pack - 1 ETB Règne Delta (ME06) + 1 Duopack ME04/ME05 + 1 portfolio Gardevoir avec un booster Chaos Ascendant (ME04) - en français",
@@ -6646,6 +6617,20 @@
       "event_id": "b00a3dff8d864108",
       "published_at": "2025-08-01T16:46:09+00:00",
       "modified_at": "2026-12-24T08:33:17+00:00",
+      "release_date": null
+    },
+    {
+      "id": "244567",
+      "title": "Pokémon - Pack - 1 Display Poings Fluides (ME07) + 1 ETB Poings Fluides (ME07) + 1 Bundle Poings Fluides (ME07) + 2 Tripack Poings Fluides (ME07) - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-pack-1-display-poings-fluides-me07-1-etb-poings-fluides-me07-1-bundle-poings-fluides-me07-2-tripack-poings-fluides-me07-en-francais/",
+      "price": 399.99,
+      "availability": "precommande",
+      "item_category": "Pack Produits",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-28T16:00:47+00:00",
+      "event_id": "26e72633f9b87529",
+      "published_at": "2026-12-28T15:56:19+00:00",
+      "modified_at": "2026-12-28T15:56:20+00:00",
       "release_date": null
     }
   ],
