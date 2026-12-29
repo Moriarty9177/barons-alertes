@@ -3875,20 +3875,6 @@
   },
   "pending": [
     {
-      "id": "244916",
-      "title": "Pokémon - Pack - 1 ETB 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tin Box Poké Ball 2024 (visuel aléatoire) + 1 Tripack Nuit Noire (ME05) + 1 Portfolio Héros Transcendants 9 pochettes - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-etb-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tin-box-poke-ball-2024-visuel-aleatoire-1-tripack-nuit-noire-me05-1-portfolio-heros-transcendan/",
-      "price": 219.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-29T16:10:34+00:00",
-      "event_id": "9c0f3894e57aaeba",
-      "published_at": "2026-12-29T14:32:07+00:00",
-      "modified_at": "2026-12-29T16:06:20+00:00",
-      "release_date": null
-    },
-    {
       "id": "244915",
       "title": "Pokémon - Pack - 1 UPC Mentali 30e anniversaire + 2 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tin Box Poké Ball 2024 (visuel aléatoire) + 2 Tripack Nuit Noire (ME05) + 1 Coffret Création de Deck Miaouss-ex + 1 Portfolio Darkrai 9 pochettes - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-upc-mentali-30e-anniversaire-2-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tin-box-poke-ball-2024-visuel-aleatoire-2-tripack-nuit-noire-me05-1-coffret-creation-de/",
@@ -3904,20 +3890,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "210529",
-      "title": "Pokémon - Pack - 1 Bundle Règne Delta (ME06) + 1 portfolio Lucario - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/bundle-pokemon/pokemon-pack-1-bundle-regne-delta-me06-1-portfolio-lucario-en-francais/",
-      "price": 64.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-14T14:35:34+00:00",
-      "event_id": "a8fcfdebf17ded4e",
-      "published_at": "2026-10-14T13:44:03+00:00",
-      "modified_at": "2026-10-14T14:34:57+00:00",
-      "release_date": null
-    },
     {
       "id": "210528",
       "title": "Pokémon - Pack - 1 Display Règne Delta (ME06) + 1 Duopack ME04/ME05 + 1 Portfolio Ectoplasma avec un booster Nuit Noire (ME05) - en français",
@@ -6699,6 +6671,20 @@
       "event_id": "1b2d35533ecc40b7",
       "published_at": "2026-12-11T12:38:10+00:00",
       "modified_at": "2026-12-29T08:53:26+00:00",
+      "release_date": null
+    },
+    {
+      "id": "244916",
+      "title": "Pokémon - Pack - 1 ETB 30e anniversaire + 1 Duopack Chaos Ascendant & Nuit Noire (ME04/ME05) + 1 Tin Box Poké Ball 2024 (visuel aléatoire) + 1 Tripack Nuit Noire (ME05) + 1 Portfolio Héros Transcendants 9 pochettes - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-pack-1-etb-30e-anniversaire-1-duopack-chaos-ascendant-nuit-noire-me04-me05-1-tin-box-poke-ball-2024-visuel-aleatoire-1-tripack-nuit-noire-me05-1-portfolio-heros-transcendan/",
+      "price": 219.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-29T16:10:34+00:00",
+      "event_id": "9c0f3894e57aaeba",
+      "published_at": "2026-12-29T14:32:07+00:00",
+      "modified_at": "2026-12-29T16:06:20+00:00",
       "release_date": null
     }
   ],
