@@ -3847,37 +3847,8 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "237637",
-      "title": "Pokémon - Booster - 30e Anniversaire - M6a - en japonais",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-booster-30e-anniversaire-m6a-en-japonais/",
-      "price": 9.99,
-      "availability": "commandable",
-      "item_category": "Booster Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-29T08:55:31+00:00",
-      "event_id": "1b2d35533ecc40b7",
-      "published_at": "2026-12-11T12:38:10+00:00",
-      "modified_at": "2026-12-29T08:53:26+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
-    {
-      "id": "210530",
-      "title": "Pokémon - Pack - 1 ETB Règne Delta (ME06) + 1 Duopack ME04/ME05 + 1 portfolio Gardevoir avec un booster Chaos Ascendant (ME04) - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/duo-pack-pokemon/pokemon-pack-1-etb-regne-delta-me06-1-duopack-me04-me05-1-portfolio-gardevoir-avec-un-booster-chaos-ascendant-me04-en-francais/",
-      "price": 134.99,
-      "availability": "commandable",
-      "item_category": "Pack Produits",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-14T14:35:34+00:00",
-      "event_id": "0887ae35b11e508d",
-      "published_at": "2026-10-14T13:44:37+00:00",
-      "modified_at": "2026-10-14T14:34:52+00:00",
-      "release_date": null
-    },
     {
       "id": "210529",
       "title": "Pokémon - Pack - 1 Bundle Règne Delta (ME06) + 1 portfolio Lucario - en français",
@@ -6659,6 +6630,20 @@
       "event_id": "26e72633f9b87529",
       "published_at": "2026-12-28T15:56:19+00:00",
       "modified_at": "2026-12-28T15:56:20+00:00",
+      "release_date": null
+    },
+    {
+      "id": "237637",
+      "title": "Pokémon - Booster - 30e Anniversaire - M6a - en japonais",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-booster-30e-anniversaire-m6a-en-japonais/",
+      "price": 9.99,
+      "availability": "commandable",
+      "item_category": "Booster Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-29T08:55:31+00:00",
+      "event_id": "1b2d35533ecc40b7",
+      "published_at": "2026-12-11T12:38:10+00:00",
+      "modified_at": "2026-12-29T08:53:26+00:00",
       "release_date": null
     }
   ],
