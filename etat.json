@@ -3841,7 +3841,10 @@
       "availability": "commandable",
       "item_category": "Booster Pokémon",
       "first_seen_at": "2026-12-29T08:55:31+00:00",
-      "last_seen_at": "2026-12-29T08:55:31+00:00"
+      "last_seen_at": "2026-12-29T08:55:31+00:00",
+      "published_at": "2026-12-11T12:38:10+00:00",
+      "modified_at": "2026-12-29T08:53:26+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3854,7 +3857,10 @@
       "item_category": "Booster Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-29T08:55:31+00:00",
-      "event_id": "1b2d35533ecc40b7"
+      "event_id": "1b2d35533ecc40b7",
+      "published_at": "2026-12-11T12:38:10+00:00",
+      "modified_at": "2026-12-29T08:53:26+00:00",
+      "release_date": null
     }
   ],
   "sent": [
