@@ -3886,37 +3886,8 @@
       "release_date": null
     }
   },
-  "pending": [
-    {
-      "id": "228643",
-      "title": "Pokémon - Figurine Super-Articulée - Méga-Dracaufeu X - 15 cm",
-      "url": "https://lecoindesbarons.com/tradingcard-game/produits-derives/figurine-pokemon/pokemon-figurine-super-articulee-mega-dracaufeu-x-15-cm/",
-      "price": 29.99,
-      "availability": "commandable",
-      "item_category": "Figurine - Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-30T13:05:32+00:00",
-      "event_id": "685359074d885533",
-      "published_at": "2026-11-27T11:57:34+00:00",
-      "modified_at": "2026-12-30T13:04:49+00:00",
-      "release_date": null
-    }
-  ],
+  "pending": [],
   "sent": [
-    {
-      "id": "204637",
-      "title": "Pokémon - Pack - 1 Mini-Tin 30e ans + 2 Mini-Tins ME03/ME04 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/pack-produits/pokemon-pack-1-mini-tin-30e-ans-2-mini-tins-me03-me04-en-francais/",
-      "price": 52.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-15T08:25:27+00:00",
-      "event_id": "6b6a15dda42d3647",
-      "published_at": "2026-09-30T15:31:42+00:00",
-      "modified_at": "2026-10-15T08:22:40+00:00",
-      "release_date": null
-    },
     {
       "id": "211047",
       "title": "Pokémon - Display- SHRINK (avec film) - 30e - M6a - en japonais",
@@ -6698,6 +6669,20 @@
       "event_id": "a4d018406a384e4a",
       "published_at": "2026-12-29T14:30:52+00:00",
       "modified_at": "2026-12-29T16:06:37+00:00",
+      "release_date": null
+    },
+    {
+      "id": "228643",
+      "title": "Pokémon - Figurine Super-Articulée - Méga-Dracaufeu X - 15 cm",
+      "url": "https://lecoindesbarons.com/tradingcard-game/produits-derives/figurine-pokemon/pokemon-figurine-super-articulee-mega-dracaufeu-x-15-cm/",
+      "price": 29.99,
+      "availability": "commandable",
+      "item_category": "Figurine - Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-30T13:05:32+00:00",
+      "event_id": "685359074d885533",
+      "published_at": "2026-11-27T11:57:34+00:00",
+      "modified_at": "2026-12-30T13:04:49+00:00",
       "release_date": null
     }
   ],
