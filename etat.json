@@ -4005,20 +4005,6 @@
   },
   "pending": [
     {
-      "id": "93507",
-      "title": "Pokémon - Deck Combat Rivalité - Rosemary - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-combat-rivalite-rosemary-en-francais/",
-      "price": 25.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "5db029f782ce030c",
-      "published_at": "2025-08-04T16:11:50+00:00",
-      "modified_at": "2026-12-31T16:54:47+00:00",
-      "release_date": null
-    },
-    {
       "id": "55662",
       "title": "Pokémon - Display - 151 - SV2A - Boîte de 20 Boosters en Japonais",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-display-sv2a-pokemon-151-boite-de-20-boosters-jap/",
@@ -4104,20 +4090,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "170981",
-      "title": "Pokémon - Coffret Collection Illustration - Premiers Partenaires - Serie 2 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-collection-illustration-premiers-partenaires-serie-2-en-francais/",
-      "price": 39.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-20T13:35:34+00:00",
-      "event_id": "7fce0147d36754bf",
-      "published_at": "2026-05-25T07:16:08+00:00",
-      "modified_at": "2026-10-20T13:35:23+00:00",
-      "release_date": null
-    },
     {
       "id": "59358",
       "title": "Coffret Pokémon - Super Premium Collection Dracaufeu EX avec figurine - en français",
@@ -6898,6 +6870,20 @@
       "observed_at": "2026-12-31T16:55:36+00:00",
       "event_id": "413412e3fc9ac2bd",
       "published_at": "2025-08-12T11:35:01+00:00",
+      "modified_at": "2026-12-31T16:54:47+00:00",
+      "release_date": null
+    },
+    {
+      "id": "93507",
+      "title": "Pokémon - Deck Combat Rivalité - Rosemary - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-combat-rivalite-rosemary-en-francais/",
+      "price": 25.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-31T16:55:36+00:00",
+      "event_id": "5db029f782ce030c",
+      "published_at": "2025-08-04T16:11:50+00:00",
       "modified_at": "2026-12-31T16:54:47+00:00",
       "release_date": null
     }
