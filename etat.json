@@ -4005,20 +4005,6 @@
   },
   "pending": [
     {
-      "id": "95071",
-      "title": "Pokémon - Pack de 4 Deck des Championnats du Monde 2024 Honolulu - en Français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-pack-de-4-deck-des-championnats-du-monde-2024-honolulu-en-francais/",
-      "price": 68.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "413412e3fc9ac2bd",
-      "published_at": "2025-08-12T11:35:01+00:00",
-      "modified_at": "2026-12-31T16:54:47+00:00",
-      "release_date": null
-    },
-    {
       "id": "93507",
       "title": "Pokémon - Deck Combat Rivalité - Rosemary - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-combat-rivalite-rosemary-en-francais/",
@@ -4118,20 +4104,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "28068",
-      "title": "Pokémon - Display - Origine Perdue - EB11 - Boîte de 36 boosters en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/coffret-epee-et-bouclier-origine-perdue-fr/",
-      "price": 449.99,
-      "availability": "commandable",
-      "item_category": "Display Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-20T11:29:23+00:00",
-      "event_id": "c36ca84c6c621c25",
-      "published_at": "2022-07-18T10:40:53+00:00",
-      "modified_at": "2026-10-20T11:26:50+00:00",
-      "release_date": null
-    },
     {
       "id": "170981",
       "title": "Pokémon - Coffret Collection Illustration - Premiers Partenaires - Serie 2 - en français",
@@ -6913,6 +6885,20 @@
       "event_id": "94cd2e96577516f4",
       "published_at": "2025-08-12T11:35:51+00:00",
       "modified_at": "2026-12-31T16:54:20+00:00",
+      "release_date": null
+    },
+    {
+      "id": "95071",
+      "title": "Pokémon - Pack de 4 Deck des Championnats du Monde 2024 Honolulu - en Français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-pack-de-4-deck-des-championnats-du-monde-2024-honolulu-en-francais/",
+      "price": 68.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-31T16:55:36+00:00",
+      "event_id": "413412e3fc9ac2bd",
+      "published_at": "2025-08-12T11:35:01+00:00",
+      "modified_at": "2026-12-31T16:54:47+00:00",
       "release_date": null
     }
   ],
