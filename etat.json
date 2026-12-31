@@ -3893,7 +3893,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-31T16:55:36+00:00",
-      "last_seen_at": "2026-12-31T16:55:36+00:00"
+      "last_seen_at": "2026-12-31T16:55:36+00:00",
+      "published_at": "2025-08-12T11:35:51+00:00",
+      "modified_at": "2026-12-31T16:54:20+00:00",
+      "release_date": null
     },
     "95071": {
       "id": "95071",
@@ -3903,7 +3906,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-31T16:55:36+00:00",
-      "last_seen_at": "2026-12-31T16:55:36+00:00"
+      "last_seen_at": "2026-12-31T16:55:36+00:00",
+      "published_at": "2025-08-12T11:35:01+00:00",
+      "modified_at": "2026-12-31T16:54:47+00:00",
+      "release_date": null
     },
     "93507": {
       "id": "93507",
@@ -3913,7 +3919,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-31T16:55:36+00:00",
-      "last_seen_at": "2026-12-31T16:55:36+00:00"
+      "last_seen_at": "2026-12-31T16:55:36+00:00",
+      "published_at": "2025-08-04T16:11:50+00:00",
+      "modified_at": "2026-12-31T16:54:47+00:00",
+      "release_date": null
     },
     "55662": {
       "id": "55662",
@@ -3923,7 +3932,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-31T16:55:36+00:00",
-      "last_seen_at": "2026-12-31T16:55:36+00:00"
+      "last_seen_at": "2026-12-31T16:55:36+00:00",
+      "published_at": "2024-06-13T14:11:49+00:00",
+      "modified_at": "2026-12-31T16:54:35+00:00",
+      "release_date": null
     },
     "54920": {
       "id": "54920",
@@ -3933,7 +3945,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-31T16:55:36+00:00",
-      "last_seen_at": "2026-12-31T16:55:36+00:00"
+      "last_seen_at": "2026-12-31T16:55:36+00:00",
+      "published_at": "2024-06-04T16:17:22+00:00",
+      "modified_at": "2026-12-31T16:54:48+00:00",
+      "release_date": null
     },
     "54921": {
       "id": "54921",
@@ -3943,7 +3958,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-31T16:55:36+00:00",
-      "last_seen_at": "2026-12-31T16:55:36+00:00"
+      "last_seen_at": "2026-12-31T16:55:36+00:00",
+      "published_at": "2024-06-04T16:14:22+00:00",
+      "modified_at": "2026-12-31T16:54:49+00:00",
+      "release_date": null
     },
     "15872": {
       "id": "15872",
@@ -3953,7 +3971,10 @@
       "availability": "commandable",
       "item_category": "Deck de Combat Pokémon",
       "first_seen_at": "2026-12-31T16:55:36+00:00",
-      "last_seen_at": "2026-12-31T16:55:36+00:00"
+      "last_seen_at": "2026-12-31T16:55:36+00:00",
+      "published_at": "2021-10-20T12:48:13+00:00",
+      "modified_at": "2026-12-31T16:54:43+00:00",
+      "release_date": null
     },
     "104797": {
       "id": "104797",
@@ -3963,7 +3984,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-31T16:55:36+00:00",
-      "last_seen_at": "2026-12-31T16:55:36+00:00"
+      "last_seen_at": "2026-12-31T16:55:36+00:00",
+      "published_at": "2025-10-17T16:47:08+00:00",
+      "modified_at": "2026-12-31T16:54:19+00:00",
+      "release_date": null
     },
     "95059": {
       "id": "95059",
@@ -3973,7 +3997,10 @@
       "availability": "commandable",
       "item_category": "Pokémon",
       "first_seen_at": "2026-12-31T16:55:36+00:00",
-      "last_seen_at": "2026-12-31T16:55:36+00:00"
+      "last_seen_at": "2026-12-31T16:55:36+00:00",
+      "published_at": "2025-08-12T11:37:18+00:00",
+      "modified_at": "2026-12-31T16:54:20+00:00",
+      "release_date": null
     }
   },
   "pending": [
@@ -3986,7 +4013,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "94cd2e96577516f4"
+      "event_id": "94cd2e96577516f4",
+      "published_at": "2025-08-12T11:35:51+00:00",
+      "modified_at": "2026-12-31T16:54:20+00:00",
+      "release_date": null
     },
     {
       "id": "95071",
@@ -3997,7 +4027,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "413412e3fc9ac2bd"
+      "event_id": "413412e3fc9ac2bd",
+      "published_at": "2025-08-12T11:35:01+00:00",
+      "modified_at": "2026-12-31T16:54:47+00:00",
+      "release_date": null
     },
     {
       "id": "93507",
@@ -4008,7 +4041,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "5db029f782ce030c"
+      "event_id": "5db029f782ce030c",
+      "published_at": "2025-08-04T16:11:50+00:00",
+      "modified_at": "2026-12-31T16:54:47+00:00",
+      "release_date": null
     },
     {
       "id": "55662",
@@ -4019,7 +4055,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "f1e691b0552ec609"
+      "event_id": "f1e691b0552ec609",
+      "published_at": "2024-06-13T14:11:49+00:00",
+      "modified_at": "2026-12-31T16:54:35+00:00",
+      "release_date": null
     },
     {
       "id": "54920",
@@ -4030,7 +4069,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "4d41251e4eb153bf"
+      "event_id": "4d41251e4eb153bf",
+      "published_at": "2024-06-04T16:17:22+00:00",
+      "modified_at": "2026-12-31T16:54:48+00:00",
+      "release_date": null
     },
     {
       "id": "54921",
@@ -4041,7 +4083,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "3c3717b7142af09a"
+      "event_id": "3c3717b7142af09a",
+      "published_at": "2024-06-04T16:14:22+00:00",
+      "modified_at": "2026-12-31T16:54:49+00:00",
+      "release_date": null
     },
     {
       "id": "15872",
@@ -4052,7 +4097,10 @@
       "item_category": "Deck de Combat Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "0b34b7dd97d2c740"
+      "event_id": "0b34b7dd97d2c740",
+      "published_at": "2021-10-20T12:48:13+00:00",
+      "modified_at": "2026-12-31T16:54:43+00:00",
+      "release_date": null
     },
     {
       "id": "104797",
@@ -4063,7 +4111,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "841b247d59846b38"
+      "event_id": "841b247d59846b38",
+      "published_at": "2025-10-17T16:47:08+00:00",
+      "modified_at": "2026-12-31T16:54:19+00:00",
+      "release_date": null
     },
     {
       "id": "95059",
@@ -4074,7 +4125,10 @@
       "item_category": "Pokémon",
       "cause": "nouvelle_fiche",
       "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "99d10a5a72dda536"
+      "event_id": "99d10a5a72dda536",
+      "published_at": "2025-08-12T11:37:18+00:00",
+      "modified_at": "2026-12-31T16:54:20+00:00",
+      "release_date": null
     }
   ],
   "sent": [
