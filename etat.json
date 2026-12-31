@@ -4005,20 +4005,6 @@
   },
   "pending": [
     {
-      "id": "15872",
-      "title": "Deck de Combat Pokémon : V : Rayquaza vs Bruyverne",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/deck-de-combat-v-rayquaza-vs-bruyverne-fr/",
-      "price": 32.99,
-      "availability": "commandable",
-      "item_category": "Deck de Combat Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "0b34b7dd97d2c740",
-      "published_at": "2021-10-20T12:48:13+00:00",
-      "modified_at": "2026-12-31T16:54:43+00:00",
-      "release_date": null
-    },
-    {
       "id": "104797",
       "title": "Pokémon - Tripack - Flammes Fantasmagoriques - Farfuret - ME02 - en français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/tripack-pokemon/pokemon-tripack-flammes-fantasmagoriques-farfuret-me02-en-francais/",
@@ -4048,20 +4034,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "174592",
-      "title": "Pokémon - Pack - 1 Display + 1 Tripack - Nuit Noire - ME05 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-pack-1-display-1-tripack-nuit-noire-me05-en-francais/",
-      "price": 239.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-20T13:40:36+00:00",
-      "event_id": "eb6a904bc2609957",
-      "published_at": "2026-06-04T15:35:37+00:00",
-      "modified_at": "2026-10-20T13:37:14+00:00",
-      "release_date": null
-    },
     {
       "id": "173879",
       "title": "Pokémon - Pack - 1 Coffret Méga-Zygarde + 1 ETB Equilibre Parfait ME03 - en français",
@@ -6843,6 +6815,20 @@
       "event_id": "3c3717b7142af09a",
       "published_at": "2024-06-04T16:14:22+00:00",
       "modified_at": "2026-12-31T16:54:49+00:00",
+      "release_date": null
+    },
+    {
+      "id": "15872",
+      "title": "Deck de Combat Pokémon : V : Rayquaza vs Bruyverne",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/deck-de-combat-v-rayquaza-vs-bruyverne-fr/",
+      "price": 32.99,
+      "availability": "commandable",
+      "item_category": "Deck de Combat Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-31T16:55:36+00:00",
+      "event_id": "0b34b7dd97d2c740",
+      "published_at": "2021-10-20T12:48:13+00:00",
+      "modified_at": "2026-12-31T16:54:43+00:00",
       "release_date": null
     }
   ],
