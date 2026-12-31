@@ -4005,20 +4005,6 @@
   },
   "pending": [
     {
-      "id": "104797",
-      "title": "Pokémon - Tripack - Flammes Fantasmagoriques - Farfuret - ME02 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/tripack-pokemon/pokemon-tripack-flammes-fantasmagoriques-farfuret-me02-en-francais/",
-      "price": 29.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-12-31T16:55:36+00:00",
-      "event_id": "841b247d59846b38",
-      "published_at": "2025-10-17T16:47:08+00:00",
-      "modified_at": "2026-12-31T16:54:19+00:00",
-      "release_date": null
-    },
-    {
       "id": "95059",
       "title": "Pokémon - Deck des Championnats du Monde 2024 Honolulu - Crushing Thorn - Fernando Cifuentes - en Français",
       "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/deck-de-combat-pokemon/pokemon-deck-des-championnats-du-monde-2024-honolulu-crushing-thorn-fernando-cifuentes-en-francais/",
@@ -4034,20 +4020,6 @@
     }
   ],
   "sent": [
-    {
-      "id": "173879",
-      "title": "Pokémon - Pack - 1 Coffret Méga-Zygarde + 1 ETB Equilibre Parfait ME03 - en français",
-      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-pack-1-coffret-mega-zygarde-1-etb-equilibre-parfait-me03-en-francais/",
-      "price": 99.99,
-      "availability": "commandable",
-      "item_category": "Pokémon",
-      "cause": "nouvelle_fiche",
-      "observed_at": "2026-10-20T13:40:36+00:00",
-      "event_id": "264fcca56ae9295b",
-      "published_at": "2026-06-02T10:05:10+00:00",
-      "modified_at": "2026-10-20T13:37:02+00:00",
-      "release_date": null
-    },
     {
       "id": "173886",
       "title": "Pokémon - Pack - 1 ETB Equilibre Parfait ME03 + 1 ETB Chaos Ascendant ME04 - en français",
@@ -6829,6 +6801,20 @@
       "event_id": "0b34b7dd97d2c740",
       "published_at": "2021-10-20T12:48:13+00:00",
       "modified_at": "2026-12-31T16:54:43+00:00",
+      "release_date": null
+    },
+    {
+      "id": "104797",
+      "title": "Pokémon - Tripack - Flammes Fantasmagoriques - Farfuret - ME02 - en français",
+      "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/tripack-pokemon/pokemon-tripack-flammes-fantasmagoriques-farfuret-me02-en-francais/",
+      "price": 29.99,
+      "availability": "commandable",
+      "item_category": "Pokémon",
+      "cause": "nouvelle_fiche",
+      "observed_at": "2026-12-31T16:55:36+00:00",
+      "event_id": "841b247d59846b38",
+      "published_at": "2025-10-17T16:47:08+00:00",
+      "modified_at": "2026-12-31T16:54:19+00:00",
       "release_date": null
     }
   ],
